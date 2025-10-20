@@ -112,7 +112,7 @@ body {
   display: flex;
   flex-direction: column;
   gap: 20px;
-  margin-bottom: 20px;
+  margin-bottom: 9px;
 }
 
 .reaction {
@@ -208,4 +208,5 @@ button {
   display: flex;
   justify-content: center;
   align-items: center;
+  margin-bottom: 20px;
 }
